@@ -18,3 +18,9 @@ I want to become a skilled Game developer and continue learning programming and 
 - CSS
 - Excel
 - Access
+
+## Interests
+
+- Programming
+- Game Development
+- Artificial Intelligence
