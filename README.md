@@ -10,3 +10,11 @@ BS Artificial Intelligence / Semester First
 
 Career Goals:
 I want to become a skilled Game developer and continue learning programming and modern technologies.
+
+## Skills
+
+- C++
+- HTML
+- CSS
+- Excel
+- Access
